@@ -59,7 +59,7 @@ kilder du stoler på.
 
 ## Tips {.protip}
 
-Plasser Minecraft og nettleseren ved siden av hverandre på skjermen. Da ser dere
+Plasser Minecraft og editoren ved siden av hverandre på skjermen. Da ser dere
 roboten gjøre det programmet sier, med en gang.
 
 

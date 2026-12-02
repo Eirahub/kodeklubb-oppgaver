@@ -91,8 +91,9 @@ __Tidsbruk__: Omtrent en time.
   prosjektet som fil før timen slutter.
 
 - Roboten står stille etter at eleven byttet vindu: Minecraft er på pause. Trykk
-  `Fortsett spill`. `F3` + `P` slår av pause når vinduet mister fokus, og
-  `/gamerule halisoncode:pause_on_lost_focus false` gjør det for hele verdenen.
+  `Fortsett spill`. Fra Halison Code 0.1.0 går nye verdener ikke på pause når
+  vinduet mister fokus. I en eldre verden slår
+  `/gamerule halisoncode:pause_on_lost_focus false` det av for hele verdenen.
 
 - Ingenting skjer når eleven trykker: programmet må kjøre og editoren stå åpen,
   og knappen må stå rett ved siden av roboten, ikke på skrå.

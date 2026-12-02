@@ -18,8 +18,8 @@ litt Minecraft før.
   Halison Code på datamaskina. [Her er installasjonen steg for
   steg](installasjon/installasjon_nn.html). Det tek omtrent ti minutt.
 
-- Start ei verd, skriv `/robot spawn` i chatten for å lage roboten, og
-  `/halisoncode` for å opne editoren i nettlesaren.
+- Start ei verd, skriv `/robot spawn` i chatten for å lage roboten, og trykk
+  `H` for å opne editoren.
 
 - Byrj med oppgåva `Kom i gang`. Oppgåvene blir vanskelegare etter kvart,
   og dei siste bruker JavaScript eller Python.

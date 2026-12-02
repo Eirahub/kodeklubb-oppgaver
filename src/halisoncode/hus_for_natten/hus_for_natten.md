@@ -29,12 +29,8 @@ hus](../bygg_et_hus/bygg_et_hus.html) og [Lageret](../lageret/lageret.html).
 - [ ] Lag en ny verden i `Overlevelse`, med `Tillat kommandoer` på. Da kan du
   skrive `/time set 0` for å prøve igjen fra morgenen.
 
-- [ ] Skriv `/robot spawn` i chatten, og `/halisoncode` for å åpne editoren.
-  Klokka går.
-
-- [ ] Skriv `/gamerule halisoncode:pause_on_lost_focus false` i chatten. Da går
-  ikke spillet på pause når du bytter til editoren, og du ser hva roboten gjør
-  mens du jobber. Du trenger bare gjøre det én gang i hver verden.
+- [ ] Skriv `/robot spawn` i chatten, og trykk `H` for å åpne editoren. Klokka
+  går.
 
 - [ ] Huset skal ha fire vegger, tak, en åpning til dør og lys inni.
 
@@ -57,9 +53,10 @@ hus](../bygg_et_hus/bygg_et_hus.html) og [Lageret](../lageret/lageret.html).
   kjører fra nettleseren, så la editoren stå åpen.
 
 - Viser Minecraft pausemenyen når du kommer tilbake, trykk `Fortsett spill`
-  (Back to Game). Roboten står stille så lenge spillet er på pause. Har du ikke
-  skrevet `/gamerule halisoncode:pause_on_lost_focus false`, gjør det nå. Du kan
-  også trykke `F3` + `P` i Minecraft.
+  (Back to Game). Roboten står stille så lenge spillet er på pause. Er verdenen
+  laget med en eldre versjon av Halison Code, skriver du
+  `/gamerule halisoncode:pause_on_lost_focus false` én gang. Da går ikke spillet
+  på pause når du bytter vindu.
 
 - Er roboten borte eller langt unna, skriv `/robot spawn` igjen. Vil du stoppe
   et program, trykk stoppknappen i editoren eller skriv `/robot stop`.

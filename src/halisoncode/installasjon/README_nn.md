@@ -55,8 +55,9 @@ modlastaren, og `/robot spawn` og `/halisoncode` verkar.
   Education Edition, på mobil, nettbrett eller konsoll. Eleven treng ein konto
   som eig spelet, eller du kan bruke éin felles konto etter lokale reglar.
 
-- [ ] __Versjonar__: Spelarrettleiinga til Halison Code nemner Minecraft 26.3
-  og 1.21.1. Sjekk rettleiinga for gjeldande versjonar før du lastar ned.
+- [ ] __Versjonar__: Halison Code 0.1.0 verkar med Minecraft 1.21.1 til 1.21.11
+  og 26.1 til 26.3. Sjekk spelarrettleiinga for gjeldande versjonar før du
+  lastar ned.
 
 - [ ] __Modlastar__: Fabric Loader (med Fabric API) eller NeoForge.
   Rettleiinga seier at Fabric Loader må vere 0.20.1 eller nyare, og oppgir
@@ -120,7 +121,7 @@ modlastaren, og `/robot spawn` og `/halisoncode` verkar.
 - [ ] Lag ei ny verd i `Skapande`, helst `Vassrett`. Då ser eleven roboten
   tydeleg, og han får blokker gratis.
 
-- [ ] Skriv `/robot spawn` og `/halisoncode`. Sjå at roboten kjem, og at
+- [ ] Skriv `/robot spawn` og trykk `H`. Sjå at roboten kjem, og at
   editoren blir opna.
 
 ## Vanlege problem {.protip}
@@ -131,9 +132,9 @@ modlastaren, og `/robot spawn` og `/halisoncode` verkar.
   lagre prosjektet som fil før timen er slutt.
 
 - Roboten står stille etter at eleven bytte vindauge: Minecraft er på pause.
-  Trykk `Attende til spelet`. `F3` + `P` slår av pause når vindauget mistar
-  fokus, og `/gamerule halisoncode:pause_on_lost_focus false` gjer det for
-  heile verda.
+  Trykk `Attende til spelet`. Frå Halison Code 0.1.0 går nye verder ikkje på
+  pause når vindauget mistar fokus. I ei eldre verd slår
+  `/gamerule halisoncode:pause_on_lost_focus false` det av for heile verda.
 
 - Chatkommandoen verkar ikkje: programmet må køyre og editoren stå open. Trykk
   `Kjør` i editoren før eleven byter til Minecraft.
@@ -151,6 +152,23 @@ modlastaren, og `/robot spawn` og `/halisoncode` verkar.
 - Roboten ventar og loggen seier at Minecraft er pausa: lukk pausemenyen.
 
 - Feil filversjon: filnamnet må passe til både modlastar og Minecraft-versjon.
+
+
+## I klasserommet {.tip}
+
+- Vil du at elevane berre skal byggje på eit bestemt område, legg ut ein
+  `Deny`-blokk. Over han byggjer ikkje elevar utan byggjerett, og heller ikkje
+  robotane deira. Med spelregelen `halisoncode:protect_world` kan dei berre
+  byggje over `Allow`-blokker. Ein `Border`-blokk gjer heile søyla til ein
+  usynleg vegg. Operatørar gir byggjerett med `/halisoncode builder add <namn>`.
+
+- `/gamerule halisoncode:enabled false` slår av Halison Code i ei verd utan å
+  fjerne moden. Programma stoppar, og robotane blir ståande.
+
+- Har klassen laga prosjekt i MakeCode for Minecraft (Minecraft Education), kan
+  dei opnast i editoren: `Hent inn` tek ei `.mkcd`-fil eller ei delt lenkje.
+  Prosjektet opnar seg i JavaScript, og linjer med kall Halison Code ikkje
+  kjenner enno, får ein kommentar.
 
 
 # Variasjonar {.activity}

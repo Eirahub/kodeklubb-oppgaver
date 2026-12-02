@@ -87,9 +87,10 @@ spelarar](https://github.com/halisonworks/mod-halisoncode/blob/develop/docs/play
 
 - [ ] Start Minecraft med profilen til modlastaren.
 
-- [ ] Set Minecraft til nynorsk: `Options...`, `Language...`, vel `Norsk
-  nynorsk (Noreg)` og trykk `Done`. Då heiter menyane det same som i
-  oppgåvene. Meldingane frå roboten er førebels på engelsk.
+- [ ] Set Minecraft til nynorsk: `Options...`, `Language...`, vel
+  `Norsk nynorsk (Noreg)` og trykk `Done`. Då heiter menyane det same som i
+  oppgåvene. Meldingane frå roboten og spelet kjem på engelsk, for Halison Code
+  finst berre på bokmål og engelsk i spelet.
 
 - [ ] Lag ei ny verd: vel `Skapande` og gjerne verdstypen `Vassrett`. Då er
   det lett å sjå kva roboten gjer, og roboten får blokker gratis.
@@ -97,14 +98,15 @@ spelarar](https://github.com/halisonworks/mod-halisoncode/blob/develop/docs/play
 - [ ] Trykk `T` for å opne chatten, skriv `/robot spawn` og trykk Enter. Ein
   liten robot dukkar opp ved føtene dine.
 
-- [ ] Skriv `/halisoncode` i chatten. Nettlesaren opnar Halison Code-editoren.
-  Han bruker same språk som nettlesaren. Du kan byte med `Språk` nedst på
-  startsida til editoren. Editoren finst berre på bokmål og engelsk, så namna
-  på klossane og knappane står på bokmål.
+- [ ] Trykk `H`, eller skriv `/halisoncode` i chatten. Nettlesaren opnar Halison
+  Code-editoren. Han bruker same språk som nettlesaren. Du kan byte med `Språk`
+  nedst på startsida til editoren. Editoren finst berre på bokmål og engelsk, så
+  namna på klossane og knappane står på bokmål.
 
-- [ ] Skriv `/gamerule halisoncode:pause_on_lost_focus false`. Då går ikkje
-  spelet på pause når eleven byter til nettlesaren, og eleven ser kva roboten
-  gjer. Det gjeld berre denne verda.
+- [ ] Brukar du Chrome eller Edge, kan du installere editoren som ein app. Klikk
+  på installer-ikonet til høgre i adressefeltet. Då opnar editoren seg i eit
+  eige vindauge med Halison Code-ikonet, og `H` opnar appen. Prosjekta er dei
+  same i appen og i nettlesaren. Minecraft må framleis køyre.
 
 ## Test prosjektet {.flag}
 
@@ -120,7 +122,9 @@ spelarar](https://github.com/halisonworks/mod-halisoncode/blob/develop/docs/play
 | "Editor link expired" | Minecraft er starta på nytt. Skriv `/halisoncode` igjen. |
 | "Not in a world" | Opne ei verd først, og trykk Kjør igjen. |
 | "Robot is not loaded" | Skriv `/robot spawn`, eller gå nærare roboten. |
-| Spelet går på pause når du byter til nettlesaren | Skriv `/gamerule halisoncode:pause_on_lost_focus false`, eller trykk `F3` + `P`. |
+| Spelet går på pause når du byter til nettlesaren | Verda er laga med ein eldre versjon. Skriv `/gamerule halisoncode:pause_on_lost_focus false`. |
+| Loggen seier "Press Run to connect again" | Sambandet til spelet vart lukka. Trykk `Kjør` igjen. |
+| "Start Minecraft først" i appen | Start Minecraft og opne ei verd, og trykk `H`. |
 | Roboten ventar, og loggen seier "Minecraft is paused" | Gå tilbake til spelet og lukk pausemenyen. |
 
 Fleire feilmeldingar står i [rettleiinga for

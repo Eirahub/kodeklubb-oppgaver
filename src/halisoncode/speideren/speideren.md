@@ -28,12 +28,9 @@ Du bør ha gjort oppgaven [Finn veien](../finn_veien/finn_veien.html) først.
 - [ ] Trykk `T` for å åpne chatten, skriv `/robot spawn` og trykk Enter. Roboten
   dukker opp ved føttene dine og ser samme vei som deg.
 
-- [ ] Trykk `T` igjen, skriv `/halisoncode` og trykk Enter. Editoren åpnes i
-  nettleseren. Trykk `Nytt prosjekt`.
-
-- [ ] Skriv `/gamerule halisoncode:pause_on_lost_focus false` i chatten. Da går
-  ikke spillet på pause når du bytter til editoren, og du ser hva roboten gjør
-  mens du jobber. Du trenger bare gjøre det én gang i hver verden.
+- [ ] Trykk `H` for å åpne editoren, eller skriv `/halisoncode` i chatten.
+  Editoren åpnes i nettleseren, eller i appen hvis du har installert den. Trykk
+  `Nytt prosjekt`.
 
 ## Slik bytter du mellom Minecraft og editoren {.tip}
 
@@ -45,9 +42,10 @@ Du bør ha gjort oppgaven [Finn veien](../finn_veien/finn_veien.html) først.
   kjører fra nettleseren, så la editoren stå åpen.
 
 - Viser Minecraft pausemenyen når du kommer tilbake, trykk `Fortsett spill`
-  (Back to Game). Roboten står stille så lenge spillet er på pause. Har du ikke
-  skrevet `/gamerule halisoncode:pause_on_lost_focus false`, gjør det nå. Du kan
-  også trykke `F3` + `P` i Minecraft.
+  (Back to Game). Roboten står stille så lenge spillet er på pause. Er verdenen
+  laget med en eldre versjon av Halison Code, skriver du
+  `/gamerule halisoncode:pause_on_lost_focus false` én gang. Da går ikke spillet
+  på pause når du bytter vindu.
 
 - Er roboten borte eller langt unna, skriv `/robot spawn` igjen. Vil du stoppe
   et program, trykk stoppknappen i editoren eller skriv `/robot stop`.

@@ -92,9 +92,9 @@ __Tidsbruk__: Omtrent ein time.
   prosjektet som fil før timen er slutt.
 
 - Roboten står stille etter at eleven bytte vindauge: Minecraft er på pause.
-  Trykk `Attende til spelet`. `F3` + `P` slår av pause når vindauget mistar
-  fokus, og `/gamerule halisoncode:pause_on_lost_focus false` gjer det for heile
-  verda.
+  Trykk `Attende til spelet`. Frå Halison Code 0.1.0 går nye verder ikkje på
+  pause når vindauget mistar fokus. I ei eldre verd slår
+  `/gamerule halisoncode:pause_on_lost_focus false` det av for heile verda.
 
 - Ingenting skjer når eleven trykkjer: programmet må køyre og editoren stå
   open, og knappen må stå rett ved sida av roboten, ikkje på skrå.

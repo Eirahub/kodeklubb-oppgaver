@@ -54,8 +54,9 @@ modlasteren, og `/robot spawn` og `/halisoncode` virker.
   Education Edition, på mobil, nettbrett eller konsoll. Eleven trenger en konto
   som eier spillet, eller du kan bruke én felles konto etter lokale regler.
 
-- [ ] __Versjoner__: Spillerveiledningen til Halison Code nevner Minecraft 26.3
-  og 1.21.1. Sjekk veiledningen for gjeldende versjoner før du laster ned.
+- [ ] __Versjoner__: Halison Code 0.1.0 virker med Minecraft 1.21.1 til 1.21.11
+  og 26.1 til 26.3. Sjekk spillerveiledningen for gjeldende versjoner før du
+  laster ned.
 
 - [ ] __Modlaster__: Fabric Loader (med Fabric API) eller NeoForge. Veiledningen
   sier at Fabric Loader må være 0.20.1 eller nyere, og angir minste

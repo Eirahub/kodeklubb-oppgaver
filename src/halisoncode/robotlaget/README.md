@@ -99,16 +99,17 @@ __Tidsbruk__: En til to timer.
   prosjektet som fil før timen slutter.
 
 - Roboten står stille etter at eleven byttet vindu: Minecraft er på pause. Trykk
-  `Fortsett spill`. `F3` + `P` slår av pause når vinduet mister fokus, og
-  `/gamerule halisoncode:pause_on_lost_focus false` gjør det for hele verdenen.
+  `Fortsett spill`. Fra Halison Code 0.1.0 går nye verdener ikke på pause når
+  vinduet mister fokus. I en eldre verden slår
+  `/gamerule halisoncode:pause_on_lost_focus false` det av for hele verdenen.
 
 - Chatkommandoen virker ikke: programmet må kjøre og editoren stå åpen. Trykk
   `Kjør` i editoren før eleven bytter til Minecraft.
 
-- "This world allows one robot per player": spilleregelen
+- "Denne verdenen tillater én robot per spiller": spilleregelen
   `halisoncode:max_robots` er ikke skrudd opp.
 
-- "robot Baerer is not loaded": sjekk navnet med `/robot list`, og gå nærmere
+- "Baerer er ikke lastet": sjekk navnet med `/robot list`, og gå nærmere
   roboten.
 
 - Baerer plukker ikke opp noe: den sto ikke rett foran Hugger, eller pausen var

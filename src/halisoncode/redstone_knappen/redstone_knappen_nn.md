@@ -29,12 +29,9 @@ Du bør ha gjort oppgåva [Kom i gang](../kom_i_gang/kom_i_gang_nn.html) først.
 - [ ] Trykk `T` for å opne chatten, skriv `/robot spawn` og trykk Enter. Roboten
   dukkar opp ved føtene dine og ser same veg som deg.
 
-- [ ] Trykk `T` igjen, skriv `/halisoncode` og trykk Enter. Editoren opnar seg
-  i nettlesaren. Trykk `Nytt prosjekt`.
-
-- [ ] Skriv `/gamerule halisoncode:pause_on_lost_focus false` i chatten. Då går
-  ikkje spelet på pause når du byter til editoren, og du ser kva roboten gjer
-  medan du jobbar. Du treng berre gjere det éin gong i kvar verd.
+- [ ] Trykk `H` for å opne editoren, eller skriv `/halisoncode` i chatten.
+  Editoren opnar seg i nettlesaren, eller i appen om du har installert han.
+  Trykk `Nytt prosjekt`.
 
 ## Slik byter du mellom Minecraft og editoren {.tip}
 
@@ -46,9 +43,10 @@ Du bør ha gjort oppgåva [Kom i gang](../kom_i_gang/kom_i_gang_nn.html) først.
   køyrer frå nettlesaren, så la editoren stå open.
 
 - Viser Minecraft pausemenyen når du kjem tilbake, trykk `Attende til spelet`
-  (Back to Game). Roboten står stille så lenge spelet er på pause. Har du ikkje
-  skrive `/gamerule halisoncode:pause_on_lost_focus false`, gjer det no. Du kan
-  òg trykke `F3` + `P` i Minecraft.
+  (Back to Game). Roboten står stille så lenge spelet er på pause. Er verda laga
+  med ein eldre versjon av Halison Code, skriv du
+  `/gamerule halisoncode:pause_on_lost_focus false` éin gong. Då går ikkje
+  spelet på pause når du byter vindauge.
 
 - Er roboten borte eller langt unna, skriv `/robot spawn` igjen. Vil du stoppe
   eit program, trykk stoppknappen i editoren eller skriv `/robot stop`.

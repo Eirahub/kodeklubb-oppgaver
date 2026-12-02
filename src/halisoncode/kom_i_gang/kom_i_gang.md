@@ -22,8 +22,7 @@ Først trenger vi en verden og en robot.
 
 Navnene i oppgavene er fra norsk Minecraft, med engelsk i parentes. Vil du ha
 Minecraft på norsk, trykk `Options...` og `Language...` på startskjermen, velg
-`Norsk bokmål (Norge)` og trykk `Done`. Roboten svarer foreløpig på engelsk, for
-eksempel `Kintro spawned, facing south`.
+`Norsk bokmål (Norge)` og trykk `Done`. Da svarer roboten på norsk også.
 
 ## Sjekkliste {.check}
 
@@ -35,10 +34,6 @@ eksempel `Kintro spawned, facing south`.
   `Superflat`. Trykk `Lag ny verden`.
 
 - [ ] Trykk `T` for å åpne chatten. Skriv `/robot spawn` og trykk Enter.
-
-- [ ] Skriv `/gamerule halisoncode:pause_on_lost_focus false` i chatten. Da går
-  ikke spillet på pause når du bytter til editoren, og du ser hva roboten gjør
-  mens du jobber. Du trenger bare gjøre det én gang i hver verden.
 
 - [ ] Roboten dukker opp ved føttene dine. Den ser samme vei som deg.
 
@@ -56,8 +51,8 @@ Programmene skriver du i nettleseren, i Halison Code-editoren.
 
 ## Sjekkliste {.check}
 
-- [ ] Trykk `T` igjen, skriv `/halisoncode` og trykk Enter. Nettleseren åpner
-  editoren.
+- [ ] Trykk `H`. Nettleseren åpner editoren. Virker ikke `H`, trykk `T`, skriv
+  `/halisoncode` og trykk Enter.
 
 - [ ] Trykk på `Nytt prosjekt` og gi prosjektet et navn, for eksempel `Første
   program`.
@@ -77,9 +72,10 @@ Programmene skriver du i nettleseren, i Halison Code-editoren.
   kjører fra nettleseren, så la editoren stå åpen.
 
 - Viser Minecraft pausemenyen når du kommer tilbake, trykk `Fortsett spill`
-  (Back to Game). Roboten står stille så lenge spillet er på pause. Har du ikke
-  skrevet `/gamerule halisoncode:pause_on_lost_focus false`, gjør det nå. Du kan
-  også trykke `F3` + `P` i Minecraft.
+  (Back to Game). Roboten står stille så lenge spillet er på pause. Er verdenen
+  laget med en eldre versjon av Halison Code, skriver du
+  `/gamerule halisoncode:pause_on_lost_focus false` én gang. Da går ikke spillet
+  på pause når du bytter vindu.
 
 - Er roboten borte eller langt unna, skriv `/robot spawn` igjen. Vil du stoppe
   et program, trykk stoppknappen i editoren eller skriv `/robot stop`.

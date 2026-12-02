@@ -86,9 +86,9 @@ spillere](https://github.com/halisonworks/mod-halisoncode/blob/develop/docs/play
 
 - [ ] Start Minecraft med profilen til modlasteren.
 
-- [ ] Sett Minecraft til norsk: `Options...`, `Language...`, velg `Norsk bokmål
-  (Norge)` og trykk `Done`. Da heter menyene det samme som i oppgavene.
-  Meldingene fra roboten er foreløpig på engelsk.
+- [ ] Sett Minecraft til norsk: `Options...`, `Language...`, velg
+  `Norsk bokmål (Norge)` og trykk `Done`. Da heter menyene det samme som i
+  oppgavene. Da svarer roboten og spillet på norsk også.
 
 - [ ] Lag en ny verden: velg `Kreativ` og gjerne verdentypen `Superflat`. Da er det
   lett å se hva roboten gjør, og roboten får blokker gratis.
@@ -96,13 +96,15 @@ spillere](https://github.com/halisonworks/mod-halisoncode/blob/develop/docs/play
 - [ ] Trykk `T` for å åpne chatten, skriv `/robot spawn` og trykk Enter. En
   liten robot dukker opp ved føttene dine.
 
-- [ ] Skriv `/halisoncode` i chatten. Nettleseren åpner Halison Code-editoren.
-  Den bruker samme språk som nettleseren. Du kan bytte med `Språk` nederst på
-  startsiden til editoren.
+- [ ] Trykk `H`, eller skriv `/halisoncode` i chatten. Nettleseren åpner Halison
+  Code-editoren. Den bruker samme språk som nettleseren. Du kan bytte med
+  `Språk` nederst på startsiden til editoren. Tasten endrer du under
+  `Kontroller` i Minecraft, under Halison Code.
 
-- [ ] Skriv `/gamerule halisoncode:pause_on_lost_focus false`. Da går ikke
-  spillet på pause når eleven bytter til nettleseren, og eleven ser hva roboten
-  gjør. Det gjelder bare denne verdenen.
+- [ ] Bruker du Chrome eller Edge, kan du installere editoren som en app. Klikk
+  på installer-ikonet til høyre i adressefeltet. Da åpnes editoren i et eget
+  vindu med Halison Code-ikonet, og `H` åpner appen. Prosjektene er de samme i
+  appen og i nettleseren. Minecraft må fortsatt kjøre.
 
 ## Test prosjektet {.flag}
 
@@ -117,8 +119,10 @@ spillere](https://github.com/halisonworks/mod-halisoncode/blob/develop/docs/play
 | `/halisoncode` finnes ikke | Halison Code er ikke lastet. Sjekk at filen ligger i `mods` og at du startet profilen til modlasteren. |
 | "Editor link expired" | Minecraft er startet på nytt. Skriv `/halisoncode` igjen. |
 | "Not in a world" | Åpne en verden først, og trykk Kjør igjen. |
-| "Robot is not loaded" | Skriv `/robot spawn`, eller gå nærmere roboten. |
-| Spillet går på pause når du bytter til nettleseren | Skriv `/gamerule halisoncode:pause_on_lost_focus false`, eller trykk `F3` + `P`. |
+| "... er ikke lastet" ("is not loaded") | Skriv `/robot spawn`, eller gå nærmere roboten. |
+| Spillet går på pause når du bytter til nettleseren | Verdenen er laget med en eldre versjon. Skriv `/gamerule halisoncode:pause_on_lost_focus false`. |
+| Loggen sier "Press Run to connect again" | Forbindelsen til spillet ble lukket. Trykk `Kjør` igjen. |
+| "Start Minecraft først" i appen | Start Minecraft og åpne en verden, og trykk `H`. |
 | Roboten venter, og loggen sier "Minecraft is paused" | Gå tilbake til spillet og lukk pausemenyen. |
 
 Flere feilmeldinger står i [veiledningen for

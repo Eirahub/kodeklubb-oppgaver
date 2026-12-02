@@ -118,8 +118,8 @@ modlasteren, og `/robot spawn` og `/halisoncode` virker.
 - [ ] Lag en ny verden i Kreativ, helst Flat. Da ser eleven roboten tydelig, og
   den får blokker gratis.
 
-- [ ] Skriv `/robot spawn` og `/halisoncode`. Se at roboten kommer og at
-  editoren åpnes.
+- [ ] Skriv `/robot spawn` og trykk `H`. Se at roboten kommer og at editoren
+  åpnes.
 
 ## Vanlige problemer {.protip}
 
@@ -129,8 +129,9 @@ modlasteren, og `/robot spawn` og `/halisoncode` virker.
   prosjektet som fil før timen slutter.
 
 - Roboten står stille etter at eleven byttet vindu: Minecraft er på pause. Trykk
-  `Fortsett spill`. `F3` + `P` slår av pause når vinduet mister fokus, og
-  `/gamerule halisoncode:pause_on_lost_focus false` gjør det for hele verdenen.
+  `Fortsett spill`. Fra Halison Code 0.1.0 går nye verdener ikke på pause når
+  vinduet mister fokus. I en eldre verden slår
+  `/gamerule halisoncode:pause_on_lost_focus false` det av for hele verdenen.
 
 - Chatkommandoen virker ikke: programmet må kjøre og editoren stå åpen. Trykk
   `Kjør` i editoren før eleven bytter til Minecraft.
@@ -143,11 +144,29 @@ modlasteren, og `/robot spawn` og `/halisoncode` virker.
 
 - "Not in a world": åpne en verden først.
 
-- "Robot is not loaded": skriv `/robot spawn`, eller gå nærmere roboten.
+- "... er ikke lastet" ("is not loaded"): skriv `/robot spawn`, eller gå nærmere
+  roboten.
 
 - Roboten venter og loggen sier at Minecraft er pauset: lukk pausemenyen.
 
 - Feil filversjon: filnavnet må matche både modlaster og Minecraft-versjon.
+
+
+## I klasserommet {.tip}
+
+- Vil du at elevene bare skal bygge på et bestemt område, legg ut en
+  `Deny`-blokk. Over den bygger ikke elever uten byggerett, og heller ikke
+  robotene deres. Med spilleregelen `halisoncode:protect_world` kan de bare
+  bygge over `Allow`-blokker. En `Border`-blokk gjør hele søylen til en usynlig
+  vegg. Operatører gir byggerett med `/halisoncode builder add <navn>`.
+
+- `/gamerule halisoncode:enabled false` slår av Halison Code i en verden uten å
+  fjerne moden. Programmene stopper, og robotene blir stående.
+
+- Har klassen laget prosjekter i MakeCode for Minecraft (Minecraft Education),
+  kan de åpnes i editoren: `Hent inn` tar en `.mkcd`-fil eller en delt lenke.
+  Prosjektet åpnes i JavaScript, og linjer med kall Halison Code ikke kjenner
+  ennå, får en kommentar.
 
 
 # Variasjoner {.activity}
